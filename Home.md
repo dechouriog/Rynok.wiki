@@ -22,4 +22,3 @@ Rynok addresses these challenges by providing a decentralized real estate market
 - Secure ETH payments
 - Escrow smart contract for transaction protection
 - Transaction history
-```
