@@ -13,7 +13,6 @@ Transactions are secured through an escrow smart contract that holds the funds u
 - Property listing management
 - Property search and filtering
 
-
 ## Business Problem
 
 Traditional real estate transactions are often slow, expensive, and dependent on multiple intermediaries such as banks, brokers, and payment processors. These processes increase transaction costs, extend settlement times, and limit accessibility for users who prefer digital assets.
