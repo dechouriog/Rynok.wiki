@@ -1,5 +1,3 @@
-# Software Project Proposal
-
 ## Project Name
 
 **Rynok – Decentralized Real Estate Marketplace**
