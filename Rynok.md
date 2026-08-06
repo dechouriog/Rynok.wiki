@@ -1,5 +1,3 @@
-# Rynok
-
 ## Project Description
 
 Rynok is a decentralized real estate marketplace that enables users to buy and sell properties using cryptocurrency. The platform allows property owners to list real estate with photos, descriptions, location, and pricing in ETH, while buyers can browse available listings and complete secure purchases using their MetaMask wallet.
