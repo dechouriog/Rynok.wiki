@@ -35,6 +35,4 @@ The properties page displays the available real estate listings, allowing users 
 
 This page presents comprehensive information about a selected property, including images, pricing, location, and additional details to support purchasing decisions.
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/ce34f251-6836-4edd-ab2b-d64666837d6e" alt="Property Details Screen" width="900">
-</p>
+<img width="1302" height="691" alt="image" src="https://github.com/user-attachments/assets/4e6276d4-ca82-40d6-8908-e912de7da037" />
