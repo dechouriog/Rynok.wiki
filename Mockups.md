@@ -18,7 +18,7 @@ The authentication page allows users to securely access the platform before inte
 
 The landing page provides an overview of the marketplace, highlighting featured properties and navigation to the main sections of the platform.
 
-<img width="1917" height="918" alt="image" src="https://github.com/user-attachments/assets/f7e79788-3393-4a54-a9ec-173c65fdb485" />
+<img width="1908" height="726" alt="image" src="https://github.com/user-attachments/assets/9314ae75-9d0b-49aa-b131-7a4a29a2cc7d" />
 ---
 
 # 3. Properties
