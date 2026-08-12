@@ -1,35 +1,93 @@
 # User Interface
 
-The following screens illustrate the main user interface of the application. The design and user experience were inspired by **Roofstock**, focusing on a clean, modern, and intuitive real estate marketplace.
+This section presents the main user interface screens of **Rynok**, illustrating the visual design and user experience of the decentralized real estate marketplace.
+
+The interface was designed with a focus on **clarity, usability, and trust**, combining a modern real estate marketplace experience with the project's Ethereum and MetaMask-based transaction workflow.
+
+The UI covers the main user journeys of the MVP, including authentication, property discovery, property details, and property listing management.
 
 ---
 
-# 1. Login
+## 1. Login
 
-The authentication page allows users to securely access the platform before interacting with marketplace features.
+The login screen provides users with a simple and secure entry point to the Rynok platform.
+
+Users can authenticate before accessing marketplace functionality such as browsing, publishing, and managing properties.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/fdf54e55-9401-4506-a579-cc2ef11c0add" alt="Login Screen" width="900">
+  <img
+    src="https://github.com/user-attachments/assets/fdf54e55-9401-4506-a579-cc2ef11c0add"
+    alt="Rynok Login Screen"
+    width="900"
+  >
 </p>
 
 ---
 
-# 2. Home
+## 2. Home
 
-The landing page provides an overview of the marketplace, highlighting featured properties and navigation to the main sections of the platform.
+The home page serves as the main entry point to Rynok.
 
-<img width="972" height="721" alt="image" src="https://github.com/user-attachments/assets/31fc024b-9895-4593-82b6-e377b6c022e6" />
+It introduces the platform, provides access to the property marketplace, and presents featured properties while guiding users toward the main actions of the application.
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/31fc024b-9895-4593-82b6-e377b6c022e6"
+    alt="Rynok Home Screen"
+    width="1000"
+  >
+</p>
+
 ---
 
-# 3. Properties
+## 3. Properties
 
-The properties page displays the available real estate listings, allowing users to browse investment opportunities through a clean and organized interface.
-<img width="1315" height="682" alt="image" src="https://github.com/user-attachments/assets/38948703-f424-46b1-a139-551d2224f86d" />
+The properties page provides access to the available real estate listings on the marketplace.
+
+Users can browse properties and explore relevant information such as property images, location, type, and price.
+
+This screen represents the main discovery experience for buyers.
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/38948703-f424-46b1-a139-551d2224f86d"
+    alt="Rynok Properties Marketplace"
+    width="1200"
+  >
+</p>
 
 ---
 
-# 4. Property Details
+## 4. Property Details
 
-This page presents comprehensive information about a selected property, including images, pricing, location, and additional details to support purchasing decisions.
+The property details page provides comprehensive information about a selected property.
 
-<img width="1302" height="691" alt="image" src="https://github.com/user-attachments/assets/4e6276d4-ca82-40d6-8908-e912de7da037" />
+It presents the property's images, description, location, pricing, and relevant information needed before initiating a purchase.
+
+The page also provides the entry point to the ETH-based purchase and escrow workflow.
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/4e6276d4-ca82-40d6-8908-e912de7da037"
+    alt="Rynok Property Details"
+    width="1200"
+  >
+</p>
+
+---
+
+## 5. Publish Property
+
+The publish property screen allows property owners to create a new listing on the Rynok marketplace.
+
+Users can provide the property's main information, including its title, description, location, pricing, and images.
+
+Once published, the property becomes available for other users to discover through the marketplace.
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/edbd9e91-4ede-4e50-91e2-14813e50a6ad"
+    alt="Rynok Publish Property"
+    width="1100"
+  >
+</p>
