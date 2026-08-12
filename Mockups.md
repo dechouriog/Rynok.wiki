@@ -25,9 +25,7 @@ The landing page provides an overview of the marketplace, highlighting featured 
 
 The properties page displays the available real estate listings, allowing users to browse investment opportunities through a clean and organized interface.
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/c7903117-373b-425c-8676-6415e8a6a513" alt="Properties Screen" width="900">
-</p>
+<img width="1307" height="671" alt="image" src="https://github.com/user-attachments/assets/47dab45b-4244-4bc7-8fc4-65678e00476c" />
 
 ---
 
