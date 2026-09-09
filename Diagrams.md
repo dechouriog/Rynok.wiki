@@ -17,9 +17,7 @@ This section contains the main design diagrams for **Rynok**. These diagrams des
 
 The architecture diagram provides a high-level overview of the Rynok platform. It illustrates how users interact with the frontend, backend services, database, blockchain network, MetaMask wallet, and the escrow smart contract.
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/2150143a-1407-406e-804a-b4ca82db2445" alt="Architecture Diagram" width="900">
-</p>
+<img width="41" height="82" alt="image" src="https://github.com/user-attachments/assets/f3b7b7ab-944e-4334-af74-eb2f8f69130a" />
 
 ---
 
@@ -27,9 +25,7 @@ The architecture diagram provides a high-level overview of the Rynok platform. I
 
 The use case diagram represents the primary interactions between users and the platform. It illustrates the actions available to buyers, sellers, and administrators throughout the property purchase lifecycle.
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/c52dc9e3-403f-401b-904d-be783956ecef" alt="Use Case Diagram" width="900">
-</p>
+<img width="41" height="82" alt="image" src="https://github.com/user-attachments/assets/19e8c491-9b8c-4b54-a7ec-ea68f1aac0d0" />
 
 ---
 
@@ -37,9 +33,7 @@ The use case diagram represents the primary interactions between users and the p
 
 The component diagram illustrates the major software modules that make up Rynok and the relationships between them, including the frontend, backend services, database, blockchain integration, and smart contracts.
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/dd95c009-fb0e-4b81-9845-3874cf6b372b" alt="Component Diagram" width="900">
-</p>
+<img width="1472" height="680" alt="image" src="https://github.com/user-attachments/assets/a4e3b365-1098-4bcf-9b0a-6c9b76a36d90" />
 
 ---
 
@@ -47,6 +41,4 @@ The component diagram illustrates the major software modules that make up Rynok 
 
 The Entity Relationship Diagram (ERD) describes the database schema, including the entities, their attributes, and the relationships used to manage users, properties, transactions, and platform data.
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/6b3d77c2-dd72-4299-b36e-248c35d999e3" alt="Entity Relationship Diagram" width="900">
-</p>
+<img width="1472" height="600" alt="image" src="https://github.com/user-attachments/assets/40a26d97-1c81-4d1d-9356-978f7049868b" />
