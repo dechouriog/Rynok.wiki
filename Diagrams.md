@@ -6,15 +6,6 @@ All diagrams below use Mermaid, which GitHub renders natively in wiki pages — 
 
 ---
 
-## Table of Contents
-
-- [[Architecture Diagram](https://claude.ai/chat/e7f6d998-6106-4eb2-b429-0510edc8611c#architecture-diagram)](#architecture-diagram)
-- [[Use Case Diagram](https://claude.ai/chat/e7f6d998-6106-4eb2-b429-0510edc8611c#use-case-diagram)](#use-case-diagram)
-- [[Component Diagram](https://claude.ai/chat/e7f6d998-6106-4eb2-b429-0510edc8611c#component-diagram)](#component-diagram)
-- [[Entity Relationship Diagram](https://claude.ai/chat/e7f6d998-6106-4eb2-b429-0510edc8611c#entity-relationship-diagram)](#entity-relationship-diagram)
-
----
-
 # Architecture Diagram
 
 The architecture diagram provides a high-level overview of the Rynok platform as currently implemented: how the Next.js frontend talks to the NestJS backend over REST, and how the backend persists data in PostgreSQL. The blockchain service and escrow smart contract are shown as **planned** (Milestone 3) — not yet integrated.
